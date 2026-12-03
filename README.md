@@ -12,4 +12,4 @@ ___
  ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀  ⠀ ⠀⠀![](https://komarev.com/ghpvc/?username=chiqorita&label=spywares&color=2c6ae3)
 
 
-$\color{e192d5}{\text{𝖺𝗎𝗍𝗎𝗆𝗇 𝗈𝗋 𝖿𝗈𝗑,}}$ <a href="https://pronouns.cc/@yap" target="_blank">𝗌𝗁𝖾/𝗂𝗍𝗌</a>, $\color{e192d5}{\text{𝖻𝗅𝖺𝖼𝗄 + 𝗇𝖺𝗍𝗂𝗏𝖾, 𝖺𝗅𝗍𝖾𝗋𝗁𝗎𝗆𝖺𝗇}}$<br>$\color{dde3d6}{\text{hii}}$
+$\color{e192d5}{\text{𝚊𝚞𝚝𝚞𝚖𝚗 𝚘𝚛 𝚏𝚘𝚡,}}$ <a href="https://pronouns.cc/@yap" target="_blank">𝗌𝗁𝖾/𝗂𝗍𝗌</a>, $\color{e192d5}{\text{𝖻𝗅𝖺𝖼𝗄 + 𝗇𝖺𝗍𝗂𝗏𝖾, 𝖺𝗅𝗍𝖾𝗋𝗁𝗎𝗆𝖺𝗇}}$<br>$\color{dde3d6}{\text{hii}}$
