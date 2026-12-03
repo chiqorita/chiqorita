@@ -12,4 +12,4 @@ ___
  ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀  ⠀ ⠀⠀![](https://komarev.com/ghpvc/?username=chiqorita&label=spywares&color=2c6ae3)
 
 
-$\color{dde3d6 }{\text{hiii}}$
+$\color{dde3d6 }{\text{autumn or fox, <a href="https://pronouns.cc/@yap" target="_blank">she/its</a>, black + native, alterhuman<br>unlabeled transfem-neu dyke <a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>, luv me a stud ♡<br>neurodivergent, ur gna have to talk me 1st, srry TwT<br><br>no dni, yall dont follow them anyway<br>i dont like most of yall, test ur luck when u talk to me<br><br>no in-depth straw or rentry or whatever abt me<br>if you wna get to know me just talk to me :3<br>c+h, whisps, and tone tags are welcomed}}$
