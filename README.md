@@ -1,5 +1,5 @@
 <img align="right" title="chxmomill3/chamomille on insta" width="470" src="https://file.garden/aeBUYxXpyQbZMHJ_/rosy">
-<p style="color: blue;" align="center">autumn or fox, <a href="https://pronouns.cc/@yap" target="_blank">she/its</a>, black + native, alterhuman<br>unlabeled transfem-neu dyke <a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>, luv me a stud ♡<br>neurodivergent, ur gna have to talk me 1st, srry TwT<br><br>no dni, yall dont follow them anyway<br>i dont like most of yall, test ur luck when u talk to me<br><br>no in-depth straw or rentry or whatever abt me<br>if you wna get to know me just talk to me :3<br>c+h, whisps, and tone tags are welcomed
+<p align="center">autumn or fox, <a href="https://pronouns.cc/@yap" target="_blank">she/its</a>, black + native, alterhuman<br>unlabeled transfem-neu dyke <a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>, luv me a stud ♡<br>neurodivergent, ur gna have to talk me 1st, srry TwT<br><br>no dni, yall dont follow them anyway<br>i dont like most of yall, test ur luck when u talk to me<br><br>no in-depth straw or rentry or whatever abt me<br>if you wna get to know me just talk to me :3<br>c+h, whisps, and tone tags are welcomed
   
 ___
 
@@ -12,4 +12,4 @@ ___
  ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀  ⠀ ⠀⠀![](https://komarev.com/ghpvc/?username=chiqorita&label=spywares&color=2c6ae3)
 
 
-$\color{dde3d6 }{\text{autumn or fox}}$, <a href="https://pronouns.cc/@yap" target="_blank">she/its</a>, $\color{dde3d6 }{\text{black + native, alterhuman<br>unlabeled transfem-neu dyke}}$ <a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>$\color{dde3d6 }{\text{, luv me a stud ♡<br>neurodivergent, ur gna have to talk me 1st, srry TwT<br><br>no dni, yall dont follow them anyway<br>i dont like most of yall, test ur luck when u talk to me<br><br>no in-depth straw or rentry or whatever abt me<br>if you wna get to know me just talk to me :3<br>c+h, whisps, and tone tags are welcomed}}$
+$\color{#ff0000}{\text{hiii<br>hii}}$
