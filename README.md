@@ -22,5 +22,5 @@ ___
 <table>
   <tr>
       <td width="5%" valign="center">
-    <div align="center">
+    <div align="left">
 place holder for badges n stuff<br>hihihihihihiihhihihihihihiihhihihihihihiihhihihhihihihihihihihi
