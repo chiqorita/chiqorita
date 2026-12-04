@@ -19,7 +19,13 @@ ___
 
 <br><br><br><br><br>
 <p align="center">$\color{#dee1d4}{\text{autumn or fox,}}$ <a href="https://pronouns.cc/@yap" target="_blank">she/its</a>$\color{#dee1d4}{\text{, black + native, alterhuman}}$<br>
-$\color{#dee1d4}{\mathtt{\text{unlabeled transfem-neu dyke}}$ <a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>$\color{#dee1d4}{\text{, luv me a stud ♡}}$<br>
+
+  
+$\color{#dee1d4}{\mathtt{\text{unlabeled transfem-neu dyke}}}$ 
+
+
+
+<a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>$\color{#dee1d4}{\text{, luv me a stud ♡}}$<br>
 $\color{#dee1d4}{\text{neurodivergent, ur gna have to talk me 1st, srry TwT}}$<br><br>
 
 <p align="center">$\color{#dee1d4}{\text{no dni, yall dont follow them anyway}}$<br>
