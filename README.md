@@ -25,11 +25,11 @@ ___
 
 $\color{#e192d5}{\text{autumn}}$ or fox, she/its, $\color{#e192d5}{\text{black}}$ + native, <ins>alterhuman</ins><br>
 unlabeled transfem-neu dyke qirl, luv me a stud $\color{#e192d5}{\text{♡}}$<br>
-$\color{#e192d5}{\text{neurodivergent}}$, ur gna have to talk me 1st, srry TwT<br><br>
+$\color{#e192d5}{\text{neurodivergent}}$, ur gna have to talk me 1st, srry<br><br>
 
 $\color{#e192d5}{\text{no dni}}$, yall dont follow them anyway<br>
 i dont like most of yall, test ur luck when u talk to me<br><br>
 
 no in-depth straw or rentry or whatever abt me<br>
 if you wna get to know me just $\color{#e192d5}{\text{talk to me}}$ :3<br>
-c+h, whisps, and tone tags are $\color{#e192d5}{\text{welcomed}}$
+c+h, <ins>whisps</ins>, and tone tags are $\color{#e192d5}{\text{welcomed}}$
