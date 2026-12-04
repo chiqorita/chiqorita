@@ -19,8 +19,8 @@ ___
 </p></p></details>
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ![](https://komarev.com/ghpvc/?username=chiqorita&label=.EXEs&color=2c6ae3)
-
+<table>
   <tr>
-      <td width="10%" valign="left">
+      <td width="5%" valign="left">
     <div align="center">
 place holder for badges n stuff<br>hihihihihihiihhihihihihihiihhihihihihihiihhihihhihihihihihihihi
