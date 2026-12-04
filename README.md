@@ -17,14 +17,19 @@ ___
 
 
 
-<br><br><br><br><br>
-<p align="center">$\color{#e192d5}{\text{autumn or fox,}}$ <a href="https://pronouns.cc/@yap" target="_blank">she/its</a>$\color{#dee1d4}{\text{, black + native, alterhuman}}$<br>$\color{#dee1d4}{\text{unlabeled transfem-neu dyke}}$ 
-<a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>$\color{#dee1d4}{\text{, luv me a stud ♡}}$<br>
-$\color{#dee1d4}{\text{neurodivergent, ur gna have to talk me 1st, srry TwT}}$<br><br>
 
-<p align="center">$\color{#dee1d4}{\text{no dni, yall dont follow them anyway}}$<br>
-$\color{#dee1d4}{\text{i dont like most of yall, test ur luck when u talk to me}}$<br><br>
 
-<p align="center">$\color{#dee1d4}{\text{no in-depth straw or rentry or whatever abt me}}$<br>
-$\color{#dee1d4}{\text{if you wna get to know me just talk to me :3}}$<br>
-$\color{#dee1d4}{\text{c+h, whisps, and tone tags are welcomed}}$
+
+
+
+
+$\color{#e192d5}{\text{autumn}}$ or fox, she/its, black + native, alterhuman<br>
+unlabeled transfem-neu dyke qirl, luv me a stud $\color{#e192d5}{\text{♡}}$<br>
+$\color{#e192d5}{\text{neurodivergent}}$, ur gna have to talk me 1st, srry TwT<br><br>
+
+$\color{#e192d5}{\text{no dni}}$, yall dont follow them anyway<br>
+i dont like most of yall, test ur luck when u talk to me<br><br>
+
+no in-depth straw or rentry or whatever abt me<br>
+if you wna get to know me just $\color{#e192d5}{\text{talk to me}}$ :3<br>
+c+h, whisps, and tone tags are $\color{#e192d5}{\text{welcomed}}$
