@@ -27,4 +27,4 @@ $\color{#dee1d4}{\text{i dont like most of yall, test ur luck when u talk to me}
 
 <p align="center">$\color{#dee1d4}{\text{no in-depth straw or rentry or whatever abt me}}$<br>
 $\color{#dee1d4}{\text{if you wna get to know me just talk to me :3}}$<br>
-$\color{#dee1d4}{\text{c+h, whisps, and tone tags are welcomed}}$
+$\color{#dee1d4}{\textbf{c+h, whisps, and tone tags are welcomed}}$
