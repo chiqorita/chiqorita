@@ -12,4 +12,13 @@ ___
  ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀  ⠀ ⠀⠀![](https://komarev.com/ghpvc/?username=chiqorita&label=spywares&color=2c6ae3)
 
 
-$\color{dde3d6}{\text{hii}}$
+$\color{dde3d6}{\text{autumn or fox, she/its, black + native, alterhuman}}$<br>
+$\color{dde3d6}{\text{unlabeled transfem-neu dyke qirl, luv me a stud ♡}}$<br>
+$\color{dde3d6}{\text{neurodivergent, ur gna have to talk me 1st, srry TwT}}$<br><br>
+
+$\color{dde3d6}{\text{no dni, yall dont follow them anyway}}$<br>
+$\color{dde3d6}{\text{i dont like most of yall, test ur luck when u talk to me}}$<br><br>
+
+$\color{dde3d6}{\text{no in-depth straw or rentry or whatever abt me}}$<br>
+$\color{dde3d6}{\text{if you wna get to know me just talk to me :3}}$<br>
+$\color{dde3d6}{\text{c+h, whisps, and tone tags are welcomed}}$
