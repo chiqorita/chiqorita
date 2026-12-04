@@ -23,7 +23,7 @@ ___
 
 
 
-$\color{#e192d5}{\text{autumn}}$ or fox, she/its, black + native, alterhuman<br>
+$\color{#e192d5}{\text{autumn}}$ or fox, she/its, $\color{#e192d5}{\text{black}}$ + native, <ins>alterhuman</ins><br>
 unlabeled transfem-neu dyke qirl, luv me a stud $\color{#e192d5}{\text{♡}}$<br>
 $\color{#e192d5}{\text{neurodivergent}}$, ur gna have to talk me 1st, srry TwT<br><br>
 
