@@ -1,7 +1,7 @@
 <img align="right" title="chxmomill3/chamomille on insta" width="470" src="https://file.garden/aeBUYxXpyQbZMHJ_/rosy">
 <p align="center">$\color{#e192d5}{\text{autumn}}$ or fox, <a href="https://pronouns.cc/@yap" target="_blank">she</a>/its, $\color{#e192d5}{\text{black}}$ & native, alterhuman<br>
 unlabeled transfem-neu dyke <a href="https://lgbtqia.wiki/wiki/Qirl" target="_blank">qirl</a>, luv me a stud ♡<br>
-$\color{#e192d5}{\text{autistic}}$, im bad at tlking pls tlk to me 1st!!!
+shy & $\color{#e192d5}{\text{autistic}}$, im bad at tlking pls tlk to me 1st!
 
 <p align="center">$\color{#e192d5}{\text{no dni}}$, yall dont follow them anyway<br>
 i dont like most of yall, test ur luck when u talk to me
