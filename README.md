@@ -12,7 +12,7 @@ c+h, whisps, and tone tags are $\color{#e192d5}{\text{welcomed}}$
   
 ___
 
-<details><summary style="font-size: 100%;" align="center" class="mb8"><u> ⠀⋅ ⠀quick list of stuff i like</u> </summary><p align="center"><br><i>dinosaurs</i>, rap, <i>r&b</i>, spiders, <i>splatoon</i>, joseimuke games, pmmm, transformers, sonic, pokemon, kengan ashura, jjba & sbr, phigros, irisu syndrome, kemono friends</p></details><details><summary style="font-size: 100%;" align="center" class="mb8"><u> ⠀⋅ ⠀what im listenin to</u> </summary><p align="center"><p align="center">
+<details><summary style="font-size: 100%;" align="center" class="mb8"><u> ⠀⋅ ⠀quick list of stuff i like</u> </summary><p align="center"><br><i>dinosaurs</i>, rap, <i>r&b</i>, spiders, <i>splatoon</i>, joseimuke games, pmmm, transformers, sonic, pokemon, <i>kengan ashura<i></i>, jjba & <i>sbr</i>, phigros, irisu syndrome, kemono friends</p></details><details><summary style="font-size: 100%;" align="center" class="mb8"><u> ⠀⋅ ⠀what im listenin to</u> </summary><p align="center"><p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=51komtp8cyvvtcab3wuasuvt4&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=51komtp8cyvvtcab3wuasuvt4&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=276ae1&bar_color_cover=false">
   </a>
