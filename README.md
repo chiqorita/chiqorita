@@ -4,7 +4,8 @@ unlabeled transfem-neu dyke <a href="https://lgbtqia.wiki/wiki/Qirl" target="_bl
 shy & $\color{#e192d5}{\text{autistic}}$, im bad at talking pls talk to me 1st !
 
 <p align="center">$\color{#e192d5}{\text{no dni}}$, theyre useless n yall dont follow them anyway<br>
-im wary of most players, a lot of yall stay buggin . .
+im wary of most players, a lot of yall stay buggin . .<br>
+other black people $\color{#e192d5}{\text{please int}}$ !
 
 <p align="center">no in-depth straw or rentry or whatever abt me<br>
 if you wna get to know me just $\color{#e192d5}{\text{talk to me}}$ ^w^<br>
