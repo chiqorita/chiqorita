@@ -8,7 +8,7 @@ im wary of most players, a lot of yall stay buggin . .
 
 <p align="center">no in-depth straw or rentry or whatever abt me<br>
 if you wna get to know me just $\color{#e192d5}{\text{talk to me}}$ ^w^<br>
-cuddles n hugs, whisps, and tone tags are $\color{#e192d5}{\text{welcomed}}$
+cuds + hugs, whisps, and tone tags are $\color{#e192d5}{\text{welcomed}}$
   
 ___
 
